@@ -1,8 +1,3 @@
--- ============================================================
--- Terrarium — banco de dados (Supabase)
--- Cole este arquivo inteiro em: Supabase > SQL Editor > New query > Run
--- ============================================================
-
 create table if not exists public.readings (
     id            bigint generated always as identity primary key,
     device_id     text        not null default 'estufa-1',
