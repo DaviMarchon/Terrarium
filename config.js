@@ -15,8 +15,8 @@
 ============================================================ */
 
 window.TERRARIUM_CONFIG = {
-    supabaseUrl: "",
-    supabaseKey: "",
+    supabaseUrl: "https://ocpeomumpiqzmjjmlfqe.supabase.co",
+    supabaseKey: "sb_publishable_nLd_6tjt8OQpMCIdz_8k_w_n_vXVPY6",
 
     // Nome da estufa. Tem que ser igual ao DEVICE_ID do secrets.h do ESP32.
     deviceId: "estufa-1",
