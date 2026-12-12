@@ -1,7 +1,7 @@
 # Terrarium — Monitoramento digital de Estufa
 
 Painel web da estufa controlada por um **ESP32**. O site **é uma tela de
-monitoramento ambiental**: mostra temperatura, umidade do ar, umidade do solo e luminosidade, e
+monitoramento ambiental**: mostra temperatura, umidade do ar e umidade do solo, e
 funciona **de qualquer lugar** (ex.: você no trabalho, a planta em casa). Ventoinha e iluminação
 são tratadas no código do ESP32 e não aparecem no site.
 
@@ -20,7 +20,6 @@ ESP32 (em casa) ── envia a cada 15 s ──▶ Supabase (banco na nuvem) ◀
 | Arquivo | Função |
 |---------|--------|
 | `index.html`, `style.css`, `script.js` | O site (HTML/CSS/JS puros, sem bibliotecas) |
-| `config.js` | Endereço do Supabase e chave **pública** — você preenche |
+| `config.js` | Endereço do Supabase e chave **pública** |
 | `supabase.sql` | Cria a tabela de leituras e as regras de segurança |
-| `esp32/terrarium_nuvem/` | Sketch do ESP32 que envia as leituras (+ `secrets.example.h`) |
 | `API.md` | Formato dos dados trocados |
