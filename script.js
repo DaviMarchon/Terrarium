@@ -50,8 +50,7 @@ const SVG_NS = "http://www.w3.org/2000/svg";
 const METRICS = {
     temperature:  { column: "temperature",   decimals: 1, minSpan: 2,  alertCode: "SENSOR_TEMPERATURE",   sensor: "temperatura" },
     airHumidity:  { column: "air_humidity",  decimals: 0, minSpan: 6,  alertCode: "SENSOR_AIR_HUMIDITY",  sensor: "umidade do ar" },
-    soilMoisture: { column: "soil_moisture", decimals: 0, minSpan: 6,  alertCode: "SENSOR_SOIL_MOISTURE", sensor: "umidade do solo" },
-    luminosity:   { column: "luminosity",    decimals: 0, minSpan: 60, alertCode: "SENSOR_LUMINOSITY",    sensor: "luminosidade" }
+    soilMoisture: { column: "soil_moisture", decimals: 0, minSpan: 6,  alertCode: "SENSOR_SOIL_MOISTURE", sensor: "umidade do solo" }
 };
 
 // Texto e cor da etiqueta de conexão para cada situação
@@ -218,7 +217,7 @@ const store = {
     lastAt: null,           // Date em que o ESP32 enviou essa leitura
     errorMessage: "",
     failures: 0,
-    history: { temperature: [], airHumidity: [], soilMoisture: [], luminosity: [] }
+    history: { temperature: [], airHumidity: [], soilMoisture: [] }
 };
 
 let api = null;
